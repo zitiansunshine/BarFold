@@ -1,6 +1,6 @@
 # BarFold
 
-This is a lightweight macOS utility for hiding the System & App Protection Override menu bar indicator in macOS 27.3.
+This is a lightweight macOS utility for hiding the System & App Protection Override menu bar indicator in macOS 27.3 (Built using Astra 6.3).
 
 The app does not require Full Disk Access, or the "System & App Protection Override", or the SIP to be disabled. It only requires access to `~/Library/Group Containers/group.com.apple.controlcenter/Library/Preferences/` to update the menu bar to remove the icon on the menubar. It also supports continuously removing the icon after awaking from sleep or reboot (requires the app to be auto-run during login).
 
